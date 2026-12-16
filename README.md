@@ -12,3 +12,9 @@ Abre `index.html` en el navegador. No necesita servidor.
 - `index.html`: estructura de la página
 - `style.css`: estilos
 - `app.js`: cálculo del precio e historial
+
+## Equipo 
+
+- Alumno 1: (Gorka)
+- Alumno 2: (Markel)
+- Alumno 3: (Iker)
