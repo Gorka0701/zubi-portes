@@ -91,7 +91,6 @@ button {
   font-size: 1.6rem;
   font-weight: bold;
   color: var(--color-principal);
-  display: none;
 }
 
 .historial li {
